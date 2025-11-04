@@ -1,0 +1,5 @@
+{
+  "name": "Copy of DKA Management Assistant",
+  "description": "A clinical decision support tool to guide the management of pediatric Diabetic Ketoacidosis (DKA) based on the ISPAD Clinical Practice Consensus Guidelines 2022.",
+  "requestFramePermissions": []
+}
